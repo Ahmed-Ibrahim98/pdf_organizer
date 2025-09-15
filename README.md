@@ -76,7 +76,7 @@ pdf-organizer/
 1. **Clone or download the project files**
 
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/Ahmed-Ibrahim98/pdf_organizer
     cd pdf-organizer
     ```
 
